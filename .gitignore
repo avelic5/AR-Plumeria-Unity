@@ -1,29 +1,21 @@
-# =========================
+# ===============================
 # Unity generated folders
-# =========================
+# ===============================
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
 [Bb]uild/
 [Bb]uilds/
 [Ll]ogs/
-[Uu]serSettings/
 [Mm]emoryCaptures/
 
-# =========================
-# Asset Store tools cache
-# =========================
-[Uu]nityPackageManager/
-[Aa]ssets/AssetStoreTools*
-
-# =========================
-# Visual Studio / Rider / VSCode
-# =========================
-.vs/
-.vscode/
-.idea/
-*.csproj
-*.sln
+# ===============================
+# Unity cache / tmp
+# ===============================
+*.tmp
+*.bak
+*.swp
+*.swo
 *.user
 *.userprefs
 *.pidb
@@ -31,56 +23,41 @@
 *.svd
 *.pdb
 *.mdb
-*.opendb
 
-# =========================
-# OS generated files
-# =========================
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# ===============================
+# OS generated
+# ===============================
 .DS_Store
-.DS_Store?
 Thumbs.db
-ehthumbs.db
 desktop.ini
 
-# =========================
-# Unity crash reports
-# =========================
+# ===============================
+# Unity meta exceptions
+# ===============================
+!Assets/**/*.meta
+!Packages/**/*.meta
+!ProjectSettings/**/*.meta
+
+# ===============================
+# AR / Vuforia
+# ===============================
+QCAR/Logs/
+QCAR/Cache/
+
+# ===============================
+# Crash & diagnostics
+# ===============================
 sysinfo.txt
-
-# =========================
-# Android / iOS builds
-# =========================
-*.apk
-*.aab
-*.ipa
-
-# =========================
-# Logs
-# =========================
-*.log
-
-# =========================
-# Addressables & StreamingAssets cache
-# =========================
-Assets/AddressableAssetsData/*/*.bin
-Assets/AddressableAssetsData/*/*.json
-Assets/StreamingAssets/*.manifest
-Assets/StreamingAssets/*.hash
-
-# =========================
-# Temporary meta files
-# =========================
-*.tmp
-*.bak
-*.swp
-
-# =========================
-# Exclude build folders (optional)
-# =========================
-Build/
-Builds/
-
-# =========================
-# JetBrains Rider
-# =========================
-.idea/
+crashlytics-build.properties

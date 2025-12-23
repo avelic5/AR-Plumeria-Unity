@@ -965,7 +965,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b9342defad7f66c45b0bc447acdb4b85, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.0063
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b9342defad7f66c45b0bc447acdb4b85, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2197,13 +2197,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "1. Kokos je Point of Interest (POI) koji omogu\u0107ava prikaz video sadr\u017Eaja
-    o plumeriji. Pritiskom na kokos pojavljuju se dva video panela \u2013 lijevi
-    prikazuje rast plumerije, dok desni sadr\u017Ei isje\u010Dak iz crtanog filma
-    Lilo & Stitch, gdje je plumerija simbol havajske kulture. \n2.U po\u010Detku
-    se prikazuje stati\u010Dna slika, a pritiskom na panel pokre\u0107e se ili pauzira
-    video, pri \u010Demu ostaje posljednji prikazani kadar. \n3.Ponovnim pritiskom
-    na kokos paneli se uklanjaju, a video zapisi se zaustavljaju."
+  m_text: "1. Kliknite na kokos da biste otvorili dva video panela: lijevi prikazuje
+    rast i razvoj plumerije, dok desni sadr\u017Ei isje\u010Dak iz crtanog filma
+    Lilo & Stitch, koji ilustruje zna\u010Daj plumerije u havajskoj kulturi. \n2.Na
+    po\u010Detku je prikazana stati\u010Dna slika. Klikom na video panel pokre\u0107ete
+    ili pauzirate video.\n3.Ponovnim klikom na kokos video paneli se zatvaraju, a
+    reprodukcija se zaustavlja."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b85a7a17470965e48871fd3aa86f7a41, type: 2}
   m_sharedMaterial: {fileID: 6508515369180278116, guid: b85a7a17470965e48871fd3aa86f7a41, type: 2}
@@ -4269,7 +4268,7 @@ VideoPlayer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2058827945}
   m_Enabled: 1
-  m_VideoClip: {fileID: 32900000, guid: acee0e0ef8a01bd49b43b592e575bdc6, type: 3}
+  m_VideoClip: {fileID: 32900000, guid: 54f344fc5fc73924e93c00440a86e5e4, type: 3}
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 0}

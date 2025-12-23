@@ -331,15 +331,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: f0ba9ccb7fc791e40a96baa1d64616ff, type: 3}
       propertyPath: m_LocalScale.x
-      value: -0.019363707
+      value: -0.027272653
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f0ba9ccb7fc791e40a96baa1d64616ff, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.01760899
+      value: 0.024801238
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f0ba9ccb7fc791e40a96baa1d64616ff, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.014285105
+      value: 0.02011974
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f0ba9ccb7fc791e40a96baa1d64616ff, type: 3}
       propertyPath: m_LocalPosition.x
@@ -347,7 +347,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f0ba9ccb7fc791e40a96baa1d64616ff, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.0421
+      value: 0.0913
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f0ba9ccb7fc791e40a96baa1d64616ff, type: 3}
       propertyPath: m_LocalPosition.z
@@ -380,6 +380,18 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: f0ba9ccb7fc791e40a96baa1d64616ff, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0.818
+      objectReference: {fileID: 0}
+    - target: {fileID: -2544825579926801102, guid: f0ba9ccb7fc791e40a96baa1d64616ff, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.000014
+      objectReference: {fileID: 0}
+    - target: {fileID: -2544825579926801102, guid: f0ba9ccb7fc791e40a96baa1d64616ff, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.000079
+      objectReference: {fileID: 0}
+    - target: {fileID: -2544825579926801102, guid: f0ba9ccb7fc791e40a96baa1d64616ff, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.000022
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: f0ba9ccb7fc791e40a96baa1d64616ff, type: 3}
       propertyPath: m_Name
@@ -1526,12 +1538,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "1. Sunce predstavlja Point of Interest (POI) koji korisniku pru\u017Ea
-    audio obja\u0161njenje osnovnih \u010Dinjenica o plumeriji. \n2. Pritiskom na
-    Sunce pokre\u0107e se audio snimak, pri \u010Demu se pozadinska muzika automatski
-    zaustavlja. \n3. Ponovnim pritiskom na Sunce audio snimak se prekida, a pozadinska
-    muzika se nastavlja. Na ovaj na\u010Din korisniku je omogu\u0107eno fokusirano
-    slu\u0161anje informacija bez ometanja ostalih zvukova u aplikaciji."
+  m_text: "1. Kliknite na Sunce da biste \u010Duli audio obja\u0161njenje o plumeriji.
+    Tokom reprodukcije pozadinska muzika se automatski pauzira. \n2. Ponovnim klikom
+    na Sunce audio se zaustavlja, a pozadinska muzika se nastavlja."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b85a7a17470965e48871fd3aa86f7a41, type: 2}
   m_sharedMaterial: {fileID: 6508515369180278116, guid: b85a7a17470965e48871fd3aa86f7a41, type: 2}
@@ -2737,7 +2746,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b9342defad7f66c45b0bc447acdb4b85, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.0063
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b9342defad7f66c45b0bc447acdb4b85, type: 3}
       propertyPath: m_LocalPosition.z

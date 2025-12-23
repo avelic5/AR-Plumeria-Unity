@@ -55,14 +55,14 @@ public class QuizController : MonoBehaviour
             new Question
             {
                 text = "Iz kojeg podneblja plumerija prirodno potiče?",
-                answers = new string[]{ "Tropske Amerike", "Skandinavije", "Srednje Evrope", "Sjeverne Afrike" },
-                correctIndex = 0
+                answers = new string[]{  "Skandinavije","Tropske Amerike", "Srednje Evrope", "Sjeverne Afrike" },
+                correctIndex = 1
             },
             new Question
             {
                 text = "Za šta se plumerija često koristi u havajskoj kulturi?",
-                answers = new string[]{ "Za vijence od cvijeća (lei)", "Za začin u hrani", "Kao sobna kaktus biljka", "Za izradu papira" },
-                correctIndex = 0
+                answers = new string[]{  "Za začin u hrani", "Kao sobna kaktus biljka","Za vijence od cvijeća (lei)", "Za izradu papira" },
+                correctIndex = 2
             },
             new Question
             {

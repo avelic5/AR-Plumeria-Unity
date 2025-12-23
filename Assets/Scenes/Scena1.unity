@@ -902,13 +902,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "1. Leptir predstavlja Point of Interest (POI) koji pru\u017Ea dodatne
-    informacije o poveznici leptira i plumerije. \n2. Pritiskom na leptira na ekranu
-    se prikazuje tekstualni sadr\u017Eaj koji obja\u0161njava ovu povezanost. Ponovnim
-    pritiskom na leptira prikazani tekst se uklanja sa scene. \n3. Ostaje na snazi
-    da se pritiskom na cvijet mijenja 3D model\n4. Scene se mijenjaju pomo\u0107u
-    dugmadi smje\u0161tenih na donjoj polovici ekrana. \n5. Dugme u gornjem lijevom
-    uglu omogu\u0107ava povratak na po\u010Detni ekran aplikacije."
+  m_text: "1. Kliknite na leptira kako biste dobili dodatne informacije. Ponovnim
+    klikom tekst se zatvara.\n2. Klikom na cvijet mo\u017Eete promijeniti 3D model
+    cvijeta.\n3. Dugmad na donjem dijelu ekrana slu\u017Ee za promjenu scena.\n4.
+    Dugme u gornjem lijevom uglu vra\u0107a vas na po\u010Detni ekran aplikacije. "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b85a7a17470965e48871fd3aa86f7a41, type: 2}
   m_sharedMaterial: {fileID: 6508515369180278116, guid: b85a7a17470965e48871fd3aa86f7a41, type: 2}
@@ -1733,7 +1730,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b9342defad7f66c45b0bc447acdb4b85, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.0063
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b9342defad7f66c45b0bc447acdb4b85, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2150,6 +2147,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b8ef06dd1bb88054583ccae8dbc795ff, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1177209314}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b8ef06dd1bb88054583ccae8dbc795ff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1177209316}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b8ef06dd1bb88054583ccae8dbc795ff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1177209317}
   m_SourcePrefab: {fileID: 100100000, guid: b8ef06dd1bb88054583ccae8dbc795ff, type: 3}
 --- !u!4 &1177209312 stripped
 Transform:
@@ -2195,6 +2198,40 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.2033722, y: 0.70456904, z: 1.5507734}
   m_Center: {x: -0.000037847927, y: 0.49439797, z: -0.03422597}
+--- !u!111 &1177209316
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1177209313}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_Animation: {fileID: 0}
+  m_Animations:
+  - {fileID: 7400000, guid: 401c17646bfee3244b4146341cedf7ea, type: 2}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_UpdateMode: 0
+  m_CullingType: 0
+--- !u!114 &1177209317
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1177209313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24864e49390469a46b461ef1cc3d31ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButterflyIdleMotion
+  amplitude: 0.02
+  frequency: 1.2
+  rotateSlightly: 1
+  rotationAmplitude: 3
+  rotationFrequency: 1.2
 --- !u!1001 &1255537874
 PrefabInstance:
   m_ObjectHideFlags: 0

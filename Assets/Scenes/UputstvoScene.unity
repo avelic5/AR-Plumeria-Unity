@@ -603,12 +603,14 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\t\t\t\tPRAVILA KORI\u0160TENJA APLIKACIJE\n\n1.Klikom na AR dugme korisniku
-    se nude dvije opcije za izbor cvijeta.\n2.Nakon izbora cvijeta potrebno je skenirati
-    sliku, \u010Dime zapo\u010Dinje AR prikaz.\n3.U AR sceni se nalaze POI (Point
-    of Interest) objekti s kojima je mogu\u0107e ostvariti interakciju.\n4.Odabrani
-    cvijet se kasnije mo\u017Ee promijeniti klikom na njega.\n5.Na svakoj sceni postoji
-    Help dugme koje obja\u0161njava dostupne funkcije i na\u010Din kori\u0161tenja."
+  m_text: "\t\t\t\tPRAVILA KORI\u0160TENJA APLIKACIJE\n\n1. Pritisnite dugme AR kako
+    biste zapo\u010Deli. Nakon toga mo\u017Eete izabrati jedan od dva ponu\u0111ena
+    cvijeta.\n2. Skenirajte sliku kada odaberete cvijet. Time se pokre\u0107e AR
+    prikaz.\n3. U AR sceni \u0107ete vidjeti POI (Point of Interest) objekte. Na
+    njih mo\u017Eete kliknuti i ostvariti interakciju.\n4. Ako \u017Eelite promijeniti
+    cvijet, kliknite na trenutno prikazani cvijet\ni izaberite drugi.\n5. Na svakoj
+    sceni dostupno je Help dugme.\nKlikom na njega dobijate kratko obja\u0161njenje
+    funkcija i na\u010Dina kori\u0161tenja aplikacije."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b85a7a17470965e48871fd3aa86f7a41, type: 2}
   m_sharedMaterial: {fileID: 6508515369180278116, guid: b85a7a17470965e48871fd3aa86f7a41, type: 2}
